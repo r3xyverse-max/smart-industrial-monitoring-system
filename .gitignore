@@ -1,0 +1,36 @@
+# IDE and build outputs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+Debug/
+Release/
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.su
+*.lst
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+wifi_credentials.h
+
+# KiCad generated backups and autosaves
+*-backups/
+*.kicad_prl
+*.lck
